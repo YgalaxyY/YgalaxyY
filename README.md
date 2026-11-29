@@ -31,10 +31,10 @@
 
 <a href="https://github.com/YgalaxyY/Agent-Workbench-Kit"><img src="assets/profile-v6/featured-agent-workbench.svg" alt="Agent Workbench — проектные инструкции для ИИ-агентов, подбор инструментов и практика с проверкой." width="100%" /></a>
 
-Agent Workbench подбирает процедуру, инструмент и критерий готовности под запрос. На примере NumPy показал путь от просьбы объяснить тему до упражнения и проверки в Python.
+Agent Workbench распределяет проверку релиза между инженерами контракта, надёжности и тестирования. В проекте видны назначения, отдельные промпты и результаты проверок клиента Bookmarkcore.
 
 <p align="center">
-  <a href="https://github.com/YgalaxyY/Agent-Workbench-Kit/blob/main/docs/DEMO.md"><img src="assets/profile-v6/action-workbench-demo.svg" alt="Посмотреть живой пример" width="242" height="44" /></a>
+  <a href="https://github.com/YgalaxyY/Agent-Workbench-Kit/blob/main/docs/CATALOG-RELEASE.md"><img src="assets/profile-v6/action-workbench-demo.svg" alt="Посмотреть живой пример" width="242" height="44" /></a>
 </p>
 
 <a href="https://github.com/YgalaxyY/GalaxyOS_BookMarkCore"><img src="assets/profile-v6/featured-bookmarks.svg" alt="BookMarkCore — личный Python-проект с AI-помощью: Telegram, LLM API и публикация в GitHub." width="100%" /></a>

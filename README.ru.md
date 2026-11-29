@@ -20,7 +20,7 @@
 
 ## Избранные проекты
 
-- **[Agent Workbench](https://github.com/YgalaxyY/Agent-Workbench-Kit)** — инструкции для ИИ-агентов, подбор инструментов по запросу и проверка результата. В проекте есть пример занятия с NumPy и воспроизводимый тест.
+- **[Agent Workbench](https://github.com/YgalaxyY/Agent-Workbench-Kit)** — инженерный оркестратор с отдельными промптами и навыками. На примере релиза клиента Bookmarkcore команда проверяет совместимость, кэш и регрессию.
 - **[BookMarkCore](https://github.com/YgalaxyY/GalaxyOS_BookMarkCore)** — Python-бот с LLM API, разбором JSON, резервными моделями и публикацией HTML через GitHub API.
 - **[DeepSynth](https://github.com/YgalaxyY/deepsynth-research)** — учебный прототип на PyTorch. Проверяю, как учёт качества кадра при объединении аудио- и видеопризнаков влияет на детекцию дипфейков. Протокол и проверки опубликованы, замеры по обновлённому протоколу впереди.
 - **[Cardora](https://github.com/YgalaxyY/Cardora-AI-Automation/blob/main/README.ru.md)** — коммерческое B2B-приложение для подготовки товарных материалов с Real-ESRGAN, Photoshop и Excel.
