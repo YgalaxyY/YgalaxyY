@@ -25,6 +25,10 @@
 
 Подробности реализации, релизы и инструкции доступны по ссылкам на карточках.
 
+<p align="center">
+  <a href="PROJECTS.ru.md#история-для-портфолио"><img src="assets/profile-v6/action-history-ru.svg" alt="История проектов для портфолио" width="244" height="44" /></a>
+</p>
+
 <a href="https://github.com/YgalaxyY/Agent-Workbench-Kit"><img src="assets/profile-v6/featured-agent-workbench.svg" alt="Agent Workbench — проектные инструкции для ИИ-агентов, подбор инструментов и практика с проверкой." width="100%" /></a>
 
 Agent Workbench подбирает процедуру, инструмент и критерий готовности под запрос. На примере NumPy показал путь от просьбы объяснить тему до упражнения и проверки в Python.
