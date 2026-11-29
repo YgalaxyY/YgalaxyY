@@ -10,6 +10,7 @@ Python, автоматизация и AI-интеграции. У каждого
 
 | Проект | Что сделано |
 | --- | --- |
+| [Agent Workbench](https://github.com/YgalaxyY/Agent-Workbench-Kit) | Семь процедур для ИИ-агентов, подбор материалов из Bookmarkcore, матрица инструментов и практический пример с проверкой в NumPy. |
 | [BookMarkCore](https://github.com/YgalaxyY/GalaxyOS_BookMarkCore) | Telegram-бот распределяет ссылки по категориям через LLM API и публикует HTML через GitHub API. Реализованы разбор JSON, резервная классификация и проверка возможных дублей. |
 | [SillyTavern / Local LLM Lab](https://github.com/YgalaxyY/local-llm-roleplay-lab) | Локальный ролевой чат с Llama и Qwen через LM Studio. Настроены персонаж и сценарии, доработан CleanUI. В личной сборке подключена генерация изображений через ComfyUI. |
 | [Excel Merge Core](https://github.com/YgalaxyY/concatenate_multiple_excel) | Python-утилита объединяет XLSX-выгрузки в один отчёт. pandas, openpyxl и простой графический интерфейс. |
