@@ -33,18 +33,18 @@ Python, автоматизация и AI-интеграции. У каждого
 
 | Проект | История |
 | --- | --- |
-| Agent Workbench | [Коммит портфолио](https://github.com/YgalaxyY/Agent-Workbench-Kit/commits/codex/portfolio/) |
-| BookMarkCore | [Коммит портфолио](https://github.com/YgalaxyY/GalaxyOS_BookMarkCore/commits/codex/portfolio/) |
-| Cardora Studio | [Коммит портфолио](https://github.com/YgalaxyY/Cardora-AI-Automation/commits/codex/portfolio/) |
-| Excel Merge Core | [Коммит портфолио](https://github.com/YgalaxyY/concatenate_multiple_excel/commits/codex/portfolio/) |
-| DeepSynth | [Коммит портфолио](https://github.com/YgalaxyY/deepsynth-research/commits/codex/portfolio/) |
-| Local LLM Roleplay Lab | [Коммит портфолио](https://github.com/YgalaxyY/local-llm-roleplay-lab/commits/codex/portfolio/) |
-| Учёт швейного производства | [Коммит портфолио](https://github.com/YgalaxyY/Sawing-Company/commits/codex/portfolio/) |
-| Ballet Arts Harmony | [Коммит портфолио](https://github.com/YgalaxyY/Ballet-Arts-Harmony/commits/codex/portfolio/) |
-| House of the Sun | [Коммит портфолио](https://github.com/YgalaxyY/House-of-the-sun/commits/codex/portfolio/) |
-| Eco Banking Tracker | [Коммит портфолио](https://github.com/YgalaxyY/eco-banking-tracker/commits/codex/portfolio/) |
-| Swarm of Agents | [Коммит портфолио](https://github.com/YgalaxyY/Swarm-of-agents/commits/codex/portfolio/) |
-| Adobe JSXBIN Decoder | [Коммит портфолио](https://github.com/YgalaxyY/Adobe-JSXBIN-Decoder/commits/codex/portfolio/) |
-| Портфолио Дениса Буракова | [Коммит портфолио](https://github.com/YgalaxyY/YgalaxyY/commits/codex/portfolio/) |
+| Agent Workbench | [Коммит портфолио](https://github.com/YgalaxyY/Agent-Workbench-Kit/commits/portfolio/) |
+| BookMarkCore | [Коммит портфолио](https://github.com/YgalaxyY/GalaxyOS_BookMarkCore/commits/portfolio/) |
+| Cardora Studio | [Коммит портфолио](https://github.com/YgalaxyY/Cardora-AI-Automation/commits/portfolio/) |
+| Excel Merge Core | [Коммит портфолио](https://github.com/YgalaxyY/concatenate_multiple_excel/commits/portfolio/) |
+| DeepSynth | [Коммит портфолио](https://github.com/YgalaxyY/deepsynth-research/commits/portfolio/) |
+| Local LLM Roleplay Lab | [Коммит портфолио](https://github.com/YgalaxyY/local-llm-roleplay-lab/commits/portfolio/) |
+| Учёт швейного производства | [Коммит портфолио](https://github.com/YgalaxyY/Sawing-Company/commits/portfolio/) |
+| Ballet Arts Harmony | [Коммит портфолио](https://github.com/YgalaxyY/Ballet-Arts-Harmony/commits/portfolio/) |
+| House of the Sun | [Коммит портфолио](https://github.com/YgalaxyY/House-of-the-sun/commits/portfolio/) |
+| Eco Banking Tracker | [Коммит портфолио](https://github.com/YgalaxyY/eco-banking-tracker/commits/portfolio/) |
+| Swarm of Agents | [Коммит портфолио](https://github.com/YgalaxyY/Swarm-of-agents/commits/portfolio/) |
+| Adobe JSXBIN Decoder | [Коммит портфолио](https://github.com/YgalaxyY/Adobe-JSXBIN-Decoder/commits/portfolio/) |
+| Портфолио Дениса Буракова | [Коммит портфолио](https://github.com/YgalaxyY/YgalaxyY/commits/portfolio/) |
 
 [Вернуться к профилю](README.md) · [Все публичные репозитории](https://github.com/YgalaxyY?tab=repositories) · [Telegram](https://t.me/YgalaxyY).
