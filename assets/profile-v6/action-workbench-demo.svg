@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242 44" role="img" aria-labelledby="title">
+  <title id="title">Посмотреть живой пример Agent Workbench</title>
+  <rect x="1" y="1" width="240" height="42" rx="9" fill="#171f2b" stroke="#526682" stroke-width="1.5"/>
+  <path d="M18 15l11 7-11 7z" fill="#c2a9fa"/>
+  <text x="40" y="28" fill="#e8eff7" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">Посмотреть живой пример</text>
+</svg>
