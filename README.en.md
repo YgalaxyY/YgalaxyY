@@ -13,13 +13,13 @@
 
 ### Hi, I'm Denis
 
-I'm interested in **Python, automation and AI tools**, from files and spreadsheets to Telegram bots, APIs and local language models. This profile brings together Cardora Studio, my commercial product, and selected personal and student projects.
+I'm interested in **Python, automation and AI tools**, from files and spreadsheets to Telegram bots, APIs and local language models. I built Cardora Studio to bring product photo processing, Photoshop templates and Excel into one Windows application.
 
 I'm studying **Computer Security in a Specialist degree program at Don State Technical University**, Rostov-on-Don. Expected graduation: **2028**.
 
 <img src="assets/profile-v6/section-projects.svg" alt="02 / Selected projects" width="100%" />
 
-See the linked repositories for implementation details, releases and setup instructions.
+<a href="https://github.com/YgalaxyY/Cardora-AI-Automation"><img src="assets/profile-v6/featured-cardora-en.svg" alt="Cardora Studio — Windows application for batch processing of product photos, Photoshop templates and Excel. Demos and installer." width="100%" /></a>
 
 <a href="https://github.com/YgalaxyY/GalaxyOS_BookMarkCore"><img src="assets/profile-v6/featured-bookmarks.svg" alt="BookMarkCore — an AI-assisted personal Python project: Telegram, LLM APIs and GitHub publishing." width="100%" /></a>
 
@@ -30,14 +30,15 @@ See the linked repositories for implementation details, releases and setup instr
 
 <p align="center">
   <a href="https://github.com/YgalaxyY/concatenate_multiple_excel"><img src="assets/profile-v6/card-excel.svg" alt="Excel Merge Core — an educational prototype for combining Excel reports; source and limitations in the README." width="47%" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/YgalaxyY/Cardora-AI-Automation"><img src="assets/profile-v6/card-cardora-commercial.svg" alt="Cardora Studio — a commercial Windows application for product image processing, Photoshop templates and Excel." width="47%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/YgalaxyY/deepsynth-research"><img src="assets/profile-v6/card-deepsynth.svg" alt="DeepSynth — an educational research prototype. Corrected-protocol benchmark results are pending." width="47%" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/YgalaxyY/local-llm-roleplay-lab"><img src="assets/profile-v6/card-sillytavern-roleplay.svg" alt="SillyTavern / Local LLM Lab — local roleplay setup, character behavior, and ComfyUI image generation in the personal build." width="47%" /></a>
+  <a href="https://github.com/YgalaxyY/deepsynth-research"><img src="assets/profile-v6/card-deepsynth.svg" alt="DeepSynth — an educational research prototype. Corrected-protocol benchmark results are pending." width="47%" /></a>
 </p>
 
 ### Other projects
+
+<p align="center">
+  <a href="https://github.com/YgalaxyY/Agent-Workbench-Kit"><img src="assets/profile-v6/other-projects/agent-workbench-en.svg" width="396" alt="Agent Workbench — agent roles, prompts and checks against source data." /></a>
+  <a href="https://github.com/YgalaxyY/local-llm-roleplay-lab"><img src="assets/profile-v6/other-projects/local-llm-en.svg" width="396" alt="Local LLM Lab — SillyTavern, local models in LM Studio and image generation with ComfyUI." /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/YgalaxyY/eco-banking-tracker"><img src="assets/profile-v6/other-projects/eco-banking-en.svg" width="396" alt="Eco Banking Tracker — Expense tracking and analytics with simulated data." /></a>

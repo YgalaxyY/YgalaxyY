@@ -13,7 +13,7 @@
 
 ### Привет, я Денис
 
-Занимаюсь **Python, автоматизацией и AI-инструментами**: от обработки файлов и таблиц до Telegram-ботов, API и локальных языковых моделей. Здесь собраны Cardora Studio, мой коммерческий продукт, а также личные и учебные проекты.
+Занимаюсь **Python, автоматизацией и AI-инструментами**: от обработки файлов и таблиц до Telegram-ботов, API и локальных языковых моделей. В Cardora Studio собрал обработку товарных фото, шаблоны Photoshop и Excel в одном Windows-приложении.
 
 Учусь на специалитете **«Компьютерная безопасность» в ДГТУ**, Ростов-на-Дону. Планируемый выпуск — **2028 год**.
 
@@ -23,21 +23,9 @@
 
 <img src="assets/profile-v6/section-projects.svg" alt="02 / Избранные проекты" width="100%" />
 
-Подробности реализации, релизы и инструкции доступны по ссылкам на карточках.
+<a href="https://github.com/YgalaxyY/Cardora-AI-Automation/blob/main/README.ru.md"><img src="assets/profile-v6/featured-cardora-ru.svg" alt="Cardora Studio — Windows-приложение, пакетная обработка товарных фото, шаблоны Photoshop и Excel. Демонстрации и установщик." width="100%" /></a>
 
-<p align="center">
-  <a href="PROJECTS.ru.md#история-для-портфолио"><img src="assets/profile-v6/action-history-ru.svg" alt="История проектов для портфолио" width="244" height="44" /></a>
-</p>
-
-<a href="https://github.com/YgalaxyY/Agent-Workbench-Kit"><img src="assets/profile-v6/featured-agent-workbench.svg" alt="Agent Workbench — проектные инструкции для ИИ-агентов, подбор инструментов и практика с проверкой." width="100%" /></a>
-
-Agent Workbench распределяет проверку релиза между инженерами контракта, надёжности и тестирования. В проекте видны назначения, отдельные промпты и результаты проверок клиента Bookmarkcore.
-
-<p align="center">
-  <a href="https://github.com/YgalaxyY/Agent-Workbench-Kit/blob/main/docs/CATALOG-RELEASE.md"><img src="assets/profile-v6/action-workbench-demo.svg" alt="Посмотреть живой пример" width="242" height="44" /></a>
-</p>
-
-<a href="https://github.com/YgalaxyY/GalaxyOS_BookMarkCore"><img src="assets/profile-v6/featured-bookmarks.svg" alt="BookMarkCore — личный Python-проект с AI-помощью: Telegram, LLM API и публикация в GitHub." width="100%" /></a>
+<a href="https://github.com/YgalaxyY/GalaxyOS_BookMarkCore"><img src="assets/profile-v6/featured-bookmarks-ru.svg" alt="BookMarkCore — Telegram-бот для классификации ссылок, проверки дублей и публикации веб-каталога." width="100%" /></a>
 
 <p align="center">
   <a href="https://github.com/YgalaxyY/GalaxyOS_BookMarkCore/blob/main/main.py"><img src="assets/profile-v6/action-source-ru.svg" alt="Исходный код" width="162" height="44" /></a>
@@ -45,15 +33,16 @@ Agent Workbench распределяет проверку релиза межд�
 </p>
 
 <p align="center">
-  <a href="https://github.com/YgalaxyY/concatenate_multiple_excel"><img src="assets/profile-v6/card-excel.svg" alt="Excel Merge Core — учебный прототип объединения Excel-отчётов; исходный код и ограничения в README." width="47%" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/YgalaxyY/Cardora-AI-Automation"><img src="assets/profile-v6/card-cardora-commercial.svg" alt="Cardora Studio — коммерческое Windows-приложение для обработки фото, Photoshop, Excel и выгрузки на Wildberries." width="47%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/YgalaxyY/deepsynth-research"><img src="assets/profile-v6/card-deepsynth.svg" alt="DeepSynth — учебный исследовательский прототип. Подтверждённые результаты по исправленному протоколу пока отсутствуют." width="47%" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/YgalaxyY/local-llm-roleplay-lab"><img src="assets/profile-v6/card-sillytavern-roleplay.svg" alt="SillyTavern / Local LLM Lab — локальный ролевой чат, персонажи, сценарии диалогов и генерация изображений через ComfyUI в личной сборке." width="47%" /></a>
+  <a href="https://github.com/YgalaxyY/concatenate_multiple_excel"><img src="assets/profile-v6/card-excel-ru.svg" alt="Excel Merge Core — учебный прототип объединения Excel-отчётов; исходный код и ограничения в README." width="47%" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/YgalaxyY/deepsynth-research"><img src="assets/profile-v6/card-deepsynth-ru.svg" alt="DeepSynth — учебный исследовательский прототип. Подтверждённые результаты по исправленному протоколу пока отсутствуют." width="47%" /></a>
 </p>
 
 ### Другие проекты
+
+<p align="center">
+  <a href="https://github.com/YgalaxyY/Agent-Workbench-Kit"><img src="assets/profile-v6/other-projects/agent-workbench-ru.svg" width="396" alt="Agent Workbench — роли для ИИ-агентов, промпты и проверка ответов по исходным данным." /></a>
+  <a href="https://github.com/YgalaxyY/local-llm-roleplay-lab"><img src="assets/profile-v6/other-projects/local-llm-ru.svg" width="396" alt="Local LLM Lab — SillyTavern, локальные модели в LM Studio и генерация изображений в ComfyUI." /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/YgalaxyY/eco-banking-tracker"><img src="assets/profile-v6/other-projects/eco-banking-ru.svg" width="396" alt="Eco Banking Tracker — Учёт расходов и аналитика на демонстрационных данных." /></a>
@@ -68,6 +57,10 @@ Agent Workbench распределяет проверку релиза межд�
 <p align="center">
   <a href="https://github.com/YgalaxyY/House-of-the-sun"><img src="assets/profile-v6/other-projects/house-of-the-sun-ru.svg" width="396" alt="House of the Sun — Сайт гостевого дома с галереей и копированием контактов." /></a>
   <a href="https://github.com/YgalaxyY/Ballet-Arts-Harmony"><img src="assets/profile-v6/other-projects/ballet-ru.svg" width="396" alt="Ballet Arts Harmony — Адаптация шаблона Free-Template.co с каруселью и анимацией при скролле." /></a>
+</p>
+
+<p align="center">
+  <a href="PROJECTS.ru.md#история-для-портфолио"><img src="assets/profile-v6/action-history-ru.svg" alt="История проектов для портфолио" width="244" height="44" /></a>
 </p>
 
 <img src="assets/profile-v6/section-workflow.svg" alt="03 / Что мне интересно" width="100%" />
